@@ -1,0 +1,6 @@
+pm.dexopt.install=speed
+pm.dexopt.bg-dexopt=speed
+pm.dexopt.boot=speed
+pm.dexopt.first-boot=speed
+pm.dexopt.ab-ota=speed
+pm.dexopt.shared=speed

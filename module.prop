@@ -1,0 +1,6 @@
+id=force_speed_dexopt
+name=Force Speed AOT Compilation
+version=1.0
+versionCode=1
+author=BlueGradientHorizon
+description=Forces the package manager to use the 'speed' compilation filter for all app installs, updates, and background optimizations.
